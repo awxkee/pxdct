@@ -4,7 +4,7 @@ exclude = ["fuzz"]
 
 [package]
 name = "pxdct"
-version = "0.3.6"
+version = "0.3.7"
 edition = "2024"
 description = "Discrete cosine transform"
 readme = "README.md"
@@ -21,8 +21,8 @@ rust-version = "1.89.0"
 [dependencies]
 num-traits = "0.2.19"
 num-complex = "0.4.6"
-pxfm = "0.1.25"
-zaft = "0.3"
+pxfm = { version = "0.2.0", features = ["bessel"] }
+zaft = "0.3.18"
 num-integer = "0.1.46"
 
 [dev-dependencies]

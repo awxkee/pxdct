@@ -26,9 +26,7 @@
  * // OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
  * // OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
  */
-use ::pxdct::{
-    MultidimensionalDctExecutor, Pxdct, PxdctError, PxdctExecutor, Scaling, TransformKind,
-};
+use ::pxdct::{Pxdct, PxdctError, PxdctExecutor, Scaling, TransformKind};
 use numpy::{PyArray1, PyArrayMethods, PyUntypedArrayMethods};
 use pyo3::exceptions::{PyRuntimeError, PyValueError};
 use pyo3::prelude::*;
