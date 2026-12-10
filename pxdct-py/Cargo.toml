@@ -1,6 +1,6 @@
 [package]
 name = "pxdct-py"
-version = "0.3.6"
+version = "0.3.8"
 edition = "2024"
 readme = "README.md"
 keywords = ["dct", "discrete", "fourier"]
